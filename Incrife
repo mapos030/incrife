@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Escucha mi música en Spotify, Apple Music, Amazon Music y más.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi música - [Tu nombre artístico]</title>
+</head>
+<body style="font-family: sans-serif; text-align: center; padding: 50px;">
+  <h1>🎵 [Tu nombre artístico]</h1>
+  <p>Escúchame en tus plataformas favoritas:</p>
+  <ul style="list-style: none; padding: 0;">
+    <li><a href="https://open.spotify.com/track/TUID" target="_blank">Spotify</a></li>
+    <li><a href="https://music.apple.com/..." target="_blank">Apple Music</a></li>
+    <li><a href="https://music.amazon.com/..." target="_blank">Amazon Music</a></li>
+    <li><a href="https://www.youtube.com/..." target="_blank">YouTube</a></li>
+  </ul>
+</body>
+</html>
